@@ -33,11 +33,7 @@ Building efficient models for endoscopic tool segmentation distilled from founda
 - ✅ Working on **MICCAI EndoVis** & **CholecSeg** datasets
 - 📝 Submitted to **IEEE Transactions on Medical Imaging**
 
-**🛠️ Tech Stack:**
-```python
-PyTorch | TorchVision | Albumentations | ONNX | Mixed Precision (AMP)
-Weights & Biases | Custom Loss Functions (BCE+Dice+Feature Distillation)
-```
+
 
 ---
 
