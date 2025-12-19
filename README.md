@@ -68,7 +68,8 @@ Weights & Biases | Custom Loss Functions (BCE+Dice+Feature Distillation)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
----
+--- 
+Link: (https://github.com/mthezn/Master-Thesis)
 
 ## 🎯 Featured Projects
 
