@@ -38,7 +38,7 @@ Building efficient models for endoscopic tool segmentation distilled from founda
 PyTorch | TorchVision | Albumentations | ONNX | Mixed Precision (AMP)
 Weights & Biases | Custom Loss Functions (BCE+Dice+Feature Distillation)
 ```
-
+Link: https://github.com/mthezn/Master-Thesis
 ---
 
 ## 💻 Technical Skills
@@ -69,7 +69,7 @@ Weights & Biases | Custom Loss Functions (BCE+Dice+Feature Distillation)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 
 --- 
-Link: (https://github.com/mthezn/Master-Thesis)
+
 
 ## 🎯 Featured Projects
 
