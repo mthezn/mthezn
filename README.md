@@ -32,11 +32,8 @@ Building efficient models for endoscopic tool segmentation distilled from founda
 - ✅ **Latency < 25 ms** on GPU (FP16) - **40+ FPS** for real-time surgery
 - ✅ Working on **MICCAI EndoVis** & **CholecSeg** datasets
 - 📝 Submitted to **IEEE Transactions on Medical Imaging**
+---
 
-**🛠️ Tech Stack:**
-```python
-PyTorch | TorchVision | Albumentations | ONNX | Mixed Precision (AMP)
-Weights & Biases | Custom Loss Functions (BCE+Dice+Feature Distillation)
 ```
 Link: https://github.com/mthezn/Master-Thesis
 ---
