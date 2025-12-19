@@ -36,7 +36,7 @@ Building efficient models for endoscopic tool segmentation distilled from founda
 
 ```
 Link: https://github.com/mthezn/Master-Thesis
----
+
 
 ## 💻 Technical Skills
 
