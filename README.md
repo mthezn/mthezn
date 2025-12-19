@@ -34,7 +34,7 @@ Building efficient models for endoscopic tool segmentation distilled from founda
 - 📝 Submitted to **IEEE Transactions on Medical Imaging**
 
 
-
+Link: https://github.com/mthezn/Master-Thesis
 ---
 
 ## 💻 Technical Skills
